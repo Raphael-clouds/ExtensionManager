@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/Raphael-clouds/ExtensionManager.git)
-- Live Site URL: [Add live site URL here](https://raphael-clouds.github.io/ExtensionManager/)
+- Solution URL: [Solution URL here](https://github.com/Raphael-clouds/ExtensionManager.git)
+- Live Site URL: [Live site URL here](https://raphael-clouds.github.io/ExtensionManager/)
 
 
 ### Built with
