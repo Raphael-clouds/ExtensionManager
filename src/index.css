@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+@theme {
+  --font-noto: "Noto Sans", sans-serif;
+  --color-card-bg: #1f2435;
+  --color-header-bg: #1f2435;
+  --color-header-bg-light: #ffffff;
+  --color-header-btn-bg: #2f354d;
+  --color-active-btn-text-color: hsl(227, 75%, 14%);
+  --background-image-dark-gradient: linear-gradient(
+    180deg,
+    #040918 0%,
+    #091540 100%
+  );
+  --background-image-light-gradient: linear-gradient(
+    180deg,
+    #ebf2fc 0%,
+    #eef8f9 100%
+  );
+}
+
+@layer components {
+  .dark-body {
+    @apply bg-dark-gradient min-h-screen pt-8;
+  }
+
+  .light-body {
+    @apply bg-light-gradient min-h-screen pt-8;
+  }
+
+  .nav-button {
+    @apply cursor-pointer bg-neutral-100/20 px-5 border border-neutral-100/15 py-2 rounded-3xl transition-all font-noto text-base focus:outline-2 focus:outline-offset-2 focus:outline-red-500 focus:bg-neutral-400/50 hover:bg-neutral-400/60;
+  }
+
+  .nav-button-light {
+    @apply cursor-pointer bg-neutral-50 px-5 border border-neutral-500/25 py-2 rounded-3xl transition-all font-noto text-base focus:outline-2 focus:outline-offset-2 focus:outline-red-500 hover:text-active-btn-text-color/50 focus:border-neutral-500/10;
+  }
+
+  .active-btn {
+    @apply bg-red-400 text-active-btn-text-color px-5 border border-red-400 rounded-3xl hover:bg-red-500 hover:border-red-500 transition-all font-noto text-base focus:bg-red-400;
+  }
+
+  .active-btn-light {
+    @apply bg-red-600 text-white px-5 border border-red-600 rounded-3xl hover:bg-red-400 hover:border-red-400 transition-all font-noto text-base focus:bg-red-600 hover:text-white;
+  }
+
+  .remove-button-dark {
+    @apply border border-neutral-100/15 px-3 py-1.5 rounded-3xl transition-all font-noto cursor-pointer text-sm focus:outline-2 focus:outline-offset-2 focus:outline-red-500 focus:bg-neutral-400/40 focus:text-white hover:bg-red-400 hover:text-active-btn-text-color xl:px-3 xl:text-sm;
+  }
+
+  .remove-button-light {
+    @apply border border-neutral-500/55 px-3 py-1.5 rounded-3xl transition-all font-noto cursor-pointer text-sm focus:outline-2 focus:outline-offset-2 focus:outline-red-500 focus:border-neutral-500/10 focus:bg-neutral-200/60 focus:text-black hover:bg-red-600 hover:border-red-600 hover:text-white xl:px-3 xl:text-sm;
+  }
+
+  .card {
+    @apply bg-card-bg p-5 rounded-2xl border border-neutral-100/15 flex flex-col justify-between min-h-52;
+  }
+
+  .light-card {
+    @apply bg-white/80 p-5 rounded-2xl border border-neutral-500/15 flex flex-col justify-between min-h-52 shadow-md shadow-neutral-500/20;
+  }
+
+  .toggle-btn-active-dark {
+    @apply flex items-center w-10 h-5 bg-red-400 rounded-full cursor-pointer justify-end py-0 px-0.5 focus:outline-2 focus:outline-offset-2 focus:outline-red-500;
+  }
+
+    .toggle-btn-active-light {
+    @apply flex items-center w-10 h-5 bg-red-600 rounded-full cursor-pointer justify-end py-0 px-0.5 focus:outline-2 focus:outline-offset-2 focus:outline-red-500 hover:bg-red-500/80 transition-all;
+  }
+
+  .toggle-btn-inactive-dark {
+    @apply flex items-center w-10 h-5 bg-neutral-100/15 rounded-full py-0 px-0.5 cursor-pointer justify-start focus:outline-2 focus:outline-offset-2 focus:outline-red-500;
+  }
+
+  .toggle-btn-inactive-light {
+    @apply flex items-center w-10 h-5 bg-neutral-500/45 rounded-full py-0 px-0.5 cursor-pointer justify-start focus:outline-2 focus:outline-offset-2 focus:outline-red-500;
+  }
+
+  .toggle-ball {
+    @apply h-4 w-4 bg-white rounded-full;
+  }
+}
